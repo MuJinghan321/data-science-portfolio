@@ -8,7 +8,7 @@ This portfolio showcases my data analysis projects, technical skills, and learni
 
 ## Projects
 
-- [Automobile Sales During Recessions](https://github.com/your-username/data-science-project) — A data visualization analysis of how recessions impact car sales across vehicle types.
+- [Automobile Sales During Recessions](https://github.com/MuJinghan321/data-science-project) — A data visualization analysis of how recessions impact car sales across vehicle types.
 
 ## Tech Stack
 
